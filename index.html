@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Agent Logo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 24px;
+            padding: 60px 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 900px;
+            width: 100%;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+            font-weight: 300;
+        }
+
+        .logo-display {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .logo-container {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 60px;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #businessLogo {
+            filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.2));
+            transition: transform 0.3s ease;
+        }
+
+        #businessLogo:hover {
+            transform: scale(1.05);
+        }
+
+        .controls {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn {
+            padding: 14px 32px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, #8b9dc3 0%, #6b7c9d 100%);
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(139, 157, 195, 0.4);
+        }
+
+        .variations {
+            margin-top: 50px;
+            padding-top: 50px;
+            border-top: 2px solid #e5e7eb;
+        }
+
+        .variations h2 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 1.8em;
+            font-weight: 300;
+        }
+
+        .variations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .variation-item {
+            background: #f9fafb;
+            padding: 30px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .variation-item:hover {
+            background: #f3f4f6;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .logo-container {
+                padding: 40px;
+            }
+
+            .controls {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Business Agent Logo</h1>
+
+        <div class="logo-display">
+            <div class="logo-container">
+                <svg id="businessLogo" width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Background Circle -->
+                    <circle cx="150" cy="150" r="145" fill="none" stroke="url(#silverGradient)" stroke-width="2" opacity="0.3"/>
+
+                    <!-- Gradients -->
+                    <defs>
+                        <linearGradient id="blueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#1e40af;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="silverGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#e5e7eb;stop-opacity:1" />
+                            <stop offset="50%" style="stop-color:#9ca3af;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#6b7280;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="briefcaseGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#2563eb;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Abstract Human Figure -->
+                    <!-- Head -->
+                    <circle cx="150" cy="85" r="22" fill="url(#blueGradient)"/>
+
+                    <!-- Body (Abstract geometric shape) -->
+                    <path d="M 150 110 L 120 140 L 120 190 L 150 200 L 180 190 L 180 140 Z"
+                          fill="url(#blueGradient)" opacity="0.9"/>
+
+                    <!-- Arms -->
+                    <path d="M 120 145 L 90 160 L 95 170 L 120 160 Z"
+                          fill="url(#silverGradient)"/>
+                    <path d="M 180 145 L 210 160 L 205 170 L 180 160 Z"
+                          fill="url(#silverGradient)"/>
+
+                    <!-- Briefcase in hand -->
+                    <g transform="translate(200, 155)">
+                        <!-- Briefcase body -->
+                        <rect x="0" y="0" width="45" height="35" rx="3"
+                              fill="url(#briefcaseGradient)" stroke="#1e40af" stroke-width="2"/>
+
+                        <!-- Briefcase handle -->
+                        <path d="M 15 0 L 15 -6 Q 22.5 -8 30 -6 L 30 0"
+                              fill="none" stroke="#1e40af" stroke-width="2.5" stroke-linecap="round"/>
+
+                        <!-- Briefcase lock -->
+                        <rect x="20" y="14" width="5" height="8" rx="1" fill="#1e40af"/>
+                        <circle cx="22.5" cy="18" r="1.5" fill="url(#silverGradient)"/>
+
+                        <!-- Briefcase lines -->
+                        <line x1="0" y1="12" x2="45" y2="12" stroke="#1e40af" stroke-width="1.5" opacity="0.5"/>
+                        <line x1="0" y1="23" x2="45" y2="23" stroke="#1e40af" stroke-width="1.5" opacity="0.5"/>
+                    </g>
+
+                    <!-- Legs (simplified) -->
+                    <path d="M 135 200 L 130 240 L 140 245 L 145 205 Z"
+                          fill="url(#silverGradient)" opacity="0.8"/>
+                    <path d="M 165 200 L 170 240 L 160 245 L 155 205 Z"
+                          fill="url(#silverGradient)" opacity="0.8"/>
+
+                    <!-- Abstract accent elements -->
+                    <circle cx="70" cy="100" r="4" fill="url(#blueGradient)" opacity="0.4"/>
+                    <circle cx="230" cy="120" r="5" fill="url(#silverGradient)" opacity="0.4"/>
+                    <circle cx="85" cy="200" r="3" fill="url(#blueGradient)" opacity="0.3"/>
+
+                    <!-- Trust symbol - shield behind figure -->
+                    <path d="M 150 115 Q 135 120 135 140 Q 135 155 150 165 Q 165 155 165 140 Q 165 120 150 115 Z"
+                          fill="url(#silverGradient)" opacity="0.2"/>
+                </svg>
+            </div>
+
+            <div class="controls">
+                <button class="btn btn-primary" onclick="downloadSVG()">Download SVG</button>
+                <button class="btn btn-secondary" onclick="downloadPNG()">Download PNG</button>
+            </div>
+        </div>
+
+        <div class="variations">
+            <h2>Logo Variations</h2>
+            <div class="variations-grid">
+                <div class="variation-item" onclick="showVariation(1)">
+                    <svg width="120" height="120" viewBox="0 0 300 300">
+                        <circle cx="150" cy="85" r="22" fill="#3b82f6"/>
+                        <path d="M 150 110 L 120 140 L 120 190 L 150 200 L 180 190 L 180 140 Z" fill="#3b82f6" opacity="0.9"/>
+                        <path d="M 120 145 L 90 160 L 95 170 L 120 160 Z" fill="#9ca3af"/>
+                        <path d="M 180 145 L 210 160 L 205 170 L 180 160 Z" fill="#9ca3af"/>
+                        <rect x="200" y="155" width="45" height="35" rx="3" fill="#2563eb"/>
+                        <path d="M 215 155 L 215 149 Q 222.5 147 230 149 L 230 155" fill="none" stroke="#1e40af" stroke-width="2"/>
+                    </svg>
+                </div>
+
+                <div class="variation-item" onclick="showVariation(2)">
+                    <svg width="120" height="120" viewBox="0 0 300 300">
+                        <circle cx="150" cy="85" r="22" fill="#1e40af"/>
+                        <path d="M 150 110 L 120 140 L 120 190 L 150 200 L 180 190 L 180 140 Z" fill="#1e40af" opacity="0.9"/>
+                        <path d="M 120 145 L 90 160 L 95 170 L 120 160 Z" fill="#6b7280"/>
+                        <path d="M 180 145 L 210 160 L 205 170 L 180 160 Z" fill="#6b7280"/>
+                        <rect x="200" y="155" width="45" height="35" rx="3" fill="#3b82f6"/>
+                    </svg>
+                </div>
+
+                <div class="variation-item" onclick="showVariation(3)">
+                    <svg width="120" height="120" viewBox="0 0 300 300">
+                        <circle cx="150" cy="85" r="22" fill="#6b7280"/>
+                        <path d="M 150 110 L 120 140 L 120 190 L 150 200 L 180 190 L 180 140 Z" fill="#6b7280" opacity="0.9"/>
+                        <path d="M 120 145 L 90 160 L 95 170 L 120 160 Z" fill="#9ca3af"/>
+                        <path d="M 180 145 L 210 160 L 205 170 L 180 160 Z" fill="#9ca3af"/>
+                        <rect x="200" y="155" width="45" height="35" rx="3" fill="#e5e7eb"/>
+                    </svg>
+                </div>
+
+                <div class="variation-item" onclick="showVariation(4)">
+                    <svg width="120" height="120" viewBox="0 0 300 300">
+                        <circle cx="150" cy="150" r="145" fill="none" stroke="#3b82f6" stroke-width="3"/>
+                        <circle cx="150" cy="85" r="22" fill="#3b82f6"/>
+                        <path d="M 150 110 L 120 140 L 120 190 L 150 200 L 180 190 L 180 140 Z" fill="#3b82f6" opacity="0.9"/>
+                        <rect x="200" y="155" width="45" height="35" rx="3" fill="#2563eb"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function downloadSVG() {
+            const svg = document.getElementById('businessLogo');
+            const svgData = new XMLSerializer().serializeToString(svg);
+            const svgBlob = new Blob([svgData], {type: 'image/svg+xml;charset=utf-8'});
+            const url = URL.createObjectURL(svgBlob);
+
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'business-agent-logo.svg';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+        }
+
+        function downloadPNG() {
+            const svg = document.getElementById('businessLogo');
+            const canvas = document.createElement('canvas');
+            const ctx = canvas.getContext('2d');
+
+            canvas.width = 1200;
+            canvas.height = 1200;
+
+            const svgData = new XMLSerializer().serializeToString(svg);
+            const img = new Image();
+            const svgBlob = new Blob([svgData], {type: 'image/svg+xml;charset=utf-8'});
+            const url = URL.createObjectURL(svgBlob);
+
+            img.onload = function() {
+                ctx.fillStyle = 'white';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+                ctx.drawImage(img, 0, 0, 1200, 1200);
+
+                canvas.toBlob(function(blob) {
+                    const pngUrl = URL.createObjectURL(blob);
+                    const link = document.createElement('a');
+                    link.href = pngUrl;
+                    link.download = 'business-agent-logo.png';
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                    URL.revokeObjectURL(pngUrl);
+                    URL.revokeObjectURL(url);
+                });
+            };
+
+            img.src = url;
+        }
+
+        function showVariation(num) {
+            alert('Variation ' + num + ' selected! You can modify the main logo code to use this color scheme.');
+        }
+    </script>
+</body>
+</html>
